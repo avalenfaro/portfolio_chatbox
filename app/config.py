@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 
     # Gemini
     gemini_api_key: str
-    gemini_model: str = "gemini-flash-3.6"
+    gemini_model: str = "gemini-3.6-flash"
     temperature: float = 0.3
     max_output_tokens: int = 1500
 
