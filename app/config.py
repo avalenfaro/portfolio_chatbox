@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     gemini_api_key: str
     gemini_model: str = "gemini-3.6-flash"
     temperature: float = 0.3
-    max_output_tokens: int = 1500
+    max_output_tokens: int = 400
 
     # Base de conocimiento
     knowledge_dir: Path = BASE_DIR / "knowledge"
